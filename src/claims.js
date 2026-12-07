@@ -33,7 +33,9 @@ export function checkClaims(text, facts, { tolerance = 0.006 } = {}) {
     const hits = numeric.filter((f) => {
       if (n.kind === "pct" && f.unit !== "pct") return false;
       if (n.kind === "usd" && f.unit !== "usd") return false;
-      return close(n.value, f.value, tolerance) || Math.abs(n.value - f.value) <= n.halfUnit;
+      // sign-insensitive: "fell 28.7%" is the fact -28.70%
+      const a = Math.abs(n.value), b = Math.abs(f.value);
+      return close(a, b, tolerance) || Math.abs(a - b) <= n.halfUnit;
     });
     return hits.length
       ? { ...n, status: "supported", facts: hits.map((f) => ({ key: f.key, label: f.label, display: f.display, evidence: f.evidence })) }
