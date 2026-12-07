@@ -1,0 +1,14 @@
+name: test
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm test
+      - name: Verify every published memo
+        run: for d in docs/*/; do if [ -f "$d/memo.json" ]; then node bin/receipts.js verify "$d" --no-anchors || exit 1; fi; done

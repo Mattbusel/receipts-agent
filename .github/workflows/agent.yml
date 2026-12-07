@@ -1,0 +1,42 @@
+name: agent
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      per_cycle:
+        description: "tokens to investigate this run"
+        default: "4"
+permissions:
+  contents: write
+concurrency:
+  group: agent
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: One autonomous pass over trending and new Solana pools
+        env:
+          CG_PRO_API_KEY: ${{ secrets.CG_PRO_API_KEY }}
+          RECEIPTS_QSTATE_SEED: ${{ secrets.RECEIPTS_QSTATE_SEED }}
+          RECEIPTS_SOLANA_SECRET: ${{ secrets.RECEIPTS_SOLANA_SECRET }}
+        run: node bin/receipts.js watch --cycles 1 --per-cycle "${{ github.event.inputs.per_cycle || '4' }}" --out docs
+      - name: Verify everything the agent just published
+        run: |
+          for d in docs/*/; do
+            if [ -f "$d/memo.json" ]; then node bin/receipts.js verify "$d" --no-anchors > /dev/null || { echo "verify failed: $d"; exit 1; }; fi
+          done
+      - name: Publish
+        run: |
+          git config user.name "receipts-agent"
+          git config user.email "receipts-agent@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet || git commit -m "agent: signed memos $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

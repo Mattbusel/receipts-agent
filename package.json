@@ -1,0 +1,25 @@
+{
+  "name": "receipts-agent",
+  "version": "0.1.0",
+  "description": "A Solana token due-diligence agent that shows its receipts: every number cites a stored, hashed Coingecko or Solana RPC response, and every memo is signed with a post-quantum hybrid signature (qstate) and a Solana key.",
+  "type": "module",
+  "bin": {
+    "receipts": "bin/receipts.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "dd": "node bin/receipts.js dd",
+    "verify": "node bin/receipts.js verify",
+    "mcp": "node bin/receipts.js mcp"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "author": "Tensorust LLC",
+  "repository": "github:Mattbusel/receipts-agent",
+  "dependencies": {
+    "@solana/web3.js": "^1.99.0",
+    "bs58": "^6.0.0"
+  }
+}

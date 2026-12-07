@@ -1,0 +1,56 @@
+[
+ {
+  "folder": "QST-AUuCEH-20261207T093927",
+  "mint": "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump",
+  "name": "QuStream (QST)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-07T09:39:27.061Z",
+  "digest": "a6e25c59744eecfcd4558959167954c6ae0e55dc46040b4452440648e393561f",
+  "anchor": null
+ },
+ {
+  "folder": "STONK-6GmAFS-20261207T093907",
+  "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+  "name": "STONK (STONK)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-07T09:39:07.571Z",
+  "digest": "c835f8d6abc610f48c6ee673916e087c51d1bfd67143ac1de398ee4ffcba067a",
+  "anchor": null
+ },
+ {
+  "folder": "QBTC-6XEE4Y-20261207T093848",
+  "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+  "name": "QUANTUM SAFE BITCOIN (QBTC)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-07T09:38:48.247Z",
+  "digest": "bd72d7674d83df8182200d02000e55f6d6d52e79b562ba52a233377d9f8e1bc4",
+  "anchor": null
+ },
+ {
+  "folder": "QI-8TiMkg-20261207T093828",
+  "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+  "name": "Quantum Inu (QI)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-07T09:38:28.888Z",
+  "digest": "2949860b0e1107ffdb2d4bb9873457f332c2fddb178fa4f3e5454d1ebd422bb2",
+  "anchor": null
+ },
+ {
+  "folder": "Blip-2V1VcR-20261207T093809",
+  "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+  "name": "Blip (Blip)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-07T09:38:09.467Z",
+  "digest": "ed64cd7f9a0af9838af65553cdbb9cdfc26642abdc1e021bc47a0fbedd1f5af4",
+  "anchor": null
+ },
+ {
+  "folder": "JUP-JUPyiw-20261207T093749",
+  "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+  "name": "Jupiter (JUP)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-07T09:37:49.447Z",
+  "digest": "87165618c018535e894ebd4a5be92245f333a2973628cb0bff658ea9d55ee886",
+  "anchor": null
+ }
+]
