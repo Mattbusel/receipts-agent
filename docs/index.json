@@ -1,5 +1,23 @@
 [
  {
+  "folder": "BITCOINER-CiYjMv-20261207T095839",
+  "mint": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
+  "name": "Bitcoiner (BITCOINER)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-07T09:58:39.894Z",
+  "digest": "5fe2e9349988b0109527364573ab22d62823e096817b496ff110aaceb13a094f",
+  "anchor": null
+ },
+ {
+  "folder": "JIMMY-38M2z4-20261207T095819",
+  "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+  "name": "Jimmy Rustles (JIMMY)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-07T09:58:19.593Z",
+  "digest": "f09aaa10edce28f836adfca97e0c06469229434a6cb1f30920853a0555db12ce",
+  "anchor": null
+ },
+ {
   "folder": "USELESS-Dz9mQ9-20261207T094157",
   "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
   "name": "USELESS COIN (USELESS)",
