@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Receipts memo: Ava AI (AVA)</title>
+<style>body{font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;max-width:1000px;margin:24px auto;padding:0 16px;color:#101828}
+table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px solid #eaecf0;padding:6px 8px;text-align:left;vertical-align:top}
+.m{color:#475467;font-family:ui-monospace,Consolas,monospace;font-size:12px;word-break:break-all}.v{display:inline-block;padding:4px 10px;border-radius:6px;color:#fff;background:#b54708;font-weight:700}
+.sev{font-weight:700;font-size:12px;padding:1px 6px;border-radius:4px;color:#fff}.high{background:#b42318}.medium{background:#b54708}.low,.info{background:#475467}
+li{margin:6px 0}footer{margin-top:32px;color:#475467;font-size:13px}</style></head><body>
+<p><a href="../index.html">All memos</a></p>
+<h1>Ava AI (AVA)</h1>
+<p class="m">DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump &middot; Solana &middot; 2026-12-07T09:41:17.122Z</p>
+<p><span class="v">CAUTION</span> <span class="m">policy receipts-policy/1; a data screen, not investment advice</span></p>
+<p>Ava AI (AVA) trades at $0.008378 <a href="#E01">[E01]</a> with $773.6K <a href="#E01">[E01]</a> of DEX liquidity and $9.81M <a href="#E01">[E01]</a> of 24h volume. FDV is $8.37M <a href="#E01">[E01]</a>, so liquidity covers 9.24% <a href="#E01">[E01]</a> of it. The top 10 of 47,758 <a href="#E02">[E02]</a> holders own 77.01% <a href="#E02">[E02]</a> of supply. On-chain, the mint authority is none (revoked) <a href="#E06">[E06]</a> and the freeze authority is none (revoked) <a href="#E06">[E06]</a>. Over the last 31 daily closes the price moved 32.33% <a href="#E05">[E05]</a> with a max drawdown of 33.90% <a href="#E05">[E05]</a>.</p>
+<h2>Findings</h2><ul><li><span class="sev medium">MEDIUM</span> 24h volume is more than 10x the pool liquidity: heavy churn, bots or wash trading are likely. <span class="m">24h volume / liquidity: 12.68x <a href="#E01">[E01]</a>; 24h DEX volume: $9.81M <a href="#E01">[E01]</a>; DEX liquidity, all pools: $773.6K <a href="#E01">[E01]</a></span></li>
+<li><span class="sev medium">MEDIUM</span> Pools disagree on price by more than 5%. <span class="m">Price spread across pools &gt;= $10K liquidity: 3524.80% <a href="#E04">[E04]</a></span></li>
+<li><span class="sev medium">MEDIUM</span> Top 10 holders own more than 50% of supply (may include locks, vesting or exchange wallets: check the addresses). <span class="m">Top 10 holders' share: 77.01% <a href="#E02">[E02]</a>; Largest holder address: 9ZPsRWGkukYeWg2Z7eZ8NaTBZ1DSuBUVzLcGQWZgE4Y4 <a href="#E03">[E03]</a></span></li></ul>
+<h2>Facts</h2><table><tr><th>Fact</th><th>Value</th><th>Evidence</th><th>How</th></tr><tr><td>Name / symbol (Coingecko)</td><td><b>Ava AI (AVA)</b></td><td><a href="#E01">E01</a></td><td class="m">data.attributes.name, .symbol</td></tr>
+<tr><td>Price (Coingecko onchain)</td><td><b>$0.008378</b></td><td><a href="#E01">E01</a></td><td class="m">data.attributes.price_usd</td></tr>
+<tr><td>Fully diluted valuation</td><td><b>$8.37M</b></td><td><a href="#E01">E01</a></td><td class="m">data.attributes.fdv_usd</td></tr>
+<tr><td>Market cap</td><td><b>$8.37M</b></td><td><a href="#E01">E01</a></td><td class="m">data.attributes.market_cap_usd (null when Coingecko has no circulating supply)</td></tr>
+<tr><td>DEX liquidity, all pools</td><td><b>$773.6K</b></td><td><a href="#E01">E01</a></td><td class="m">data.attributes.total_reserve_in_usd</td></tr>
+<tr><td>24h DEX volume</td><td><b>$9.81M</b></td><td><a href="#E01">E01</a></td><td class="m">data.attributes.volume_usd.h24</td></tr>
+<tr><td>Total supply (Coingecko)</td><td><b>999,189,782.75</b></td><td><a href="#E01">E01</a></td><td class="m">data.attributes.normalized_total_supply</td></tr>
+<tr><td>Coingecko coin page</td><td><b>ava-ai</b></td><td><a href="#E01">E01</a></td><td class="m">data.attributes.coingecko_coin_id</td></tr>
+<tr><td>24h volume / liquidity</td><td><b>12.68x</b></td><td><a href="#E01">E01</a></td><td class="m">volume_usd.h24 / total_reserve_in_usd</td></tr>
+<tr><td>Liquidity / FDV</td><td><b>9.24%</b></td><td><a href="#E01">E01</a></td><td class="m">total_reserve_in_usd / fdv_usd x 100</td></tr>
+<tr><td>GeckoTerminal score</td><td><b>79.0/100</b></td><td><a href="#E02">E02</a></td><td class="m">data.attributes.gt_score</td></tr>
+<tr><td>Holder count</td><td><b>47,758</b></td><td><a href="#E02">E02</a></td><td class="m">data.attributes.holders.count</td></tr>
+<tr><td>Top 10 holders' share</td><td><b>77.01%</b></td><td><a href="#E02">E02</a></td><td class="m">data.attributes.holders.distribution_percentage.top_10</td></tr>
+<tr><td>Developer wallet holding</td><td><b>0.00%</b></td><td><a href="#E02">E02</a></td><td class="m">data.attributes.developer_holding_percentage</td></tr>
+<tr><td>Mint authority (Coingecko)</td><td><b>no</b></td><td><a href="#E02">E02</a></td><td class="m">data.attributes.mint_authority</td></tr>
+<tr><td>Freeze authority (Coingecko)</td><td><b>no</b></td><td><a href="#E02">E02</a></td><td class="m">data.attributes.freeze_authority</td></tr>
+<tr><td>Honeypot flag (Coingecko)</td><td><b>unknown</b></td><td><a href="#E02">E02</a></td><td class="m">data.attributes.is_honeypot</td></tr>
+<tr><td>Largest holder's share</td><td><b>17.35%</b></td><td><a href="#E03">E03</a></td><td class="m">holders[0].percentage</td></tr>
+<tr><td>Largest holder address</td><td><b>9ZPsRWGkukYeWg2Z7eZ8NaTBZ1DSuBUVzLcGQWZgE4Y4</b></td><td><a href="#E03">E03</a></td><td class="m">holders[0].address</td></tr>
+<tr><td>Pools on first page</td><td><b>20</b></td><td><a href="#E04">E04</a></td><td class="m">len(data)</td></tr>
+<tr><td>Deepest pool</td><td><b>AVA / SOL on raydium (GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k)</b></td><td><a href="#E04">E04</a></td><td class="m">max reserve_in_usd</td></tr>
+<tr><td>Deepest pool liquidity</td><td><b>$1.01M</b></td><td><a href="#E04">E04</a></td><td class="m">max reserve_in_usd</td></tr>
+<tr><td>Oldest listed pool age</td><td><b>753.6 days</b></td><td><a href="#E04">E04</a></td><td class="m">evidence fetched_at - min(pool_created_at)</td></tr>
+<tr><td>Price spread across pools &gt;= $10K liquidity</td><td><b>3524.80%</b></td><td><a href="#E04">E04</a></td><td class="m">(max - min) / min of the token's USD price (base or quote side) over pools with reserve &gt;= $10K</td></tr>
+<tr><td>Daily candles available (deepest pool)</td><td><b>31</b></td><td><a href="#E05">E05</a></td><td class="m">len(ohlcv_list)</td></tr>
+<tr><td>Price change over 31 daily closes</td><td><b>32.33%</b></td><td><a href="#E05">E05</a></td><td class="m">last close / first close - 1</td></tr>
+<tr><td>Max drawdown in window</td><td><b>33.90%</b></td><td><a href="#E05">E05</a></td><td class="m">max over t of 1 - close_t / running peak</td></tr>
+<tr><td>Daily volatility (stdev of log returns)</td><td><b>10.28%</b></td><td><a href="#E05">E05</a></td><td class="m">sample stdev of ln(close_t / close_t-1)</td></tr>
+<tr><td>Token program (Solana)</td><td><b>spl-token</b></td><td><a href="#E06">E06</a></td><td class="m">result.value.data.program</td></tr>
+<tr><td>Mint authority (Solana mint account)</td><td><b>none (revoked)</b></td><td><a href="#E06">E06</a></td><td class="m">parsed.info.mintAuthority</td></tr>
+<tr><td>Freeze authority (Solana mint account)</td><td><b>none (revoked)</b></td><td><a href="#E06">E06</a></td><td class="m">parsed.info.freezeAuthority</td></tr>
+<tr><td>Supply (Solana mint account)</td><td><b>999,189,782.75</b></td><td><a href="#E06">E06</a></td><td class="m">parsed.info.supply / 10^decimals</td></tr>
+<tr><td>Token-2022 extensions</td><td><b>none</b></td><td><a href="#E06">E06</a></td><td class="m">parsed.info.extensions[].extension</td></tr>
+<tr><td>Mint authority: Coingecko vs chain</td><td><b>agree</b></td><td><a href="#E02">E02</a> <a href="#E06">E06</a></td><td class="m">token_info.mint_authority ('yes'/'no') vs mintAuthority != null</td></tr>
+<tr><td>Freeze authority: Coingecko vs chain</td><td><b>agree</b></td><td><a href="#E02">E02</a> <a href="#E06">E06</a></td><td class="m">token_info.freeze_authority vs freezeAuthority != null</td></tr>
+<tr><td>Supply difference: Coingecko vs chain</td><td><b>0.00%</b></td><td><a href="#E01">E01</a> <a href="#E06">E06</a></td><td class="m">|cg normalized_total_supply - chain supply| / chain supply</td></tr>
+<tr><td>Decimals: Coingecko vs chain</td><td><b>agree</b></td><td><a href="#E01">E01</a> <a href="#E06">E06</a></td><td class="m">cg decimals == chain decimals</td></tr></table>
+<h2>Evidence</h2><p>Each response is stored byte-for-byte and hashed into the signed payload.</p>
+<table><tr><th>Id</th><th>Source</th><th>Request</th><th>Fetched (UTC)</th><th>SHA-256</th></tr><tr id="E01"><td>E01</td><td>coingecko</td><td class="m">GET https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump</td><td>2026-12-07T09:40:57.595Z</td><td class="m"><a href="evidence/E01.json">0a01759d3ff8c54c...</a></td></tr>
+<tr id="E02"><td>E02</td><td>coingecko</td><td class="m">GET https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump/info</td><td>2026-12-07T09:40:57.780Z</td><td class="m"><a href="evidence/E02.json">557091d9ee2816f8...</a></td></tr>
+<tr id="E03"><td>E03</td><td>coingecko</td><td class="m">GET https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump/top_holders</td><td>2026-12-07T09:40:57.937Z</td><td class="m"><a href="evidence/E03.json">72ca8ea2b1acca16...</a></td></tr>
+<tr id="E04"><td>E04</td><td>coingecko</td><td class="m">GET https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump/pools?page=1</td><td>2026-12-07T09:40:58.221Z</td><td class="m"><a href="evidence/E04.json">723929fb1eccd244...</a></td></tr>
+<tr id="E05"><td>E05</td><td>coingecko</td><td class="m">GET https://pro-api.coingecko.com/api/v3/onchain/networks/solana/pools/GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k/ohlcv/day?aggregate=1&amp;limit=31&amp;currency=usd&amp;token=base</td><td>2026-12-07T09:40:58.700Z</td><td class="m"><a href="evidence/E05.json">ec1860e618e665b0...</a></td></tr>
+<tr id="E06"><td>E06</td><td>solana-rpc</td><td class="m">POST getAccountInfo https://api.mainnet-beta.solana.com/</td><td>2026-12-07T09:40:58.768Z</td><td class="m"><a href="evidence/E06.json">2d5c3ecdf9f5706f...</a></td></tr></table>
+<h2>Signatures</h2>
+<p class="m">digest 006f9f7e2ede153f7b26b948322ded385ff0c00b9ef5b69ce9ce263bdd7c6c77<br>ML-DSA-65 + SLH-DSA-SHA2-128s (qstate) fingerprint de5da54fe090083f32d90e02d67c82b02fe84ac06fc863155976eb682139ab2b<br>Solana Ed25519 signer ESSaePaaAgtScxLB7K5mZUSg4mvJV1kNyTYyBmsFnYXx</p>
+<p>Files: <a href="memo.json">memo.json</a> (payload + signatures) &middot; <a href="memo.md">memo.md</a></p>
+<footer>Market data provided by <a href="https://www.coingecko.com/en/api">CoinGecko</a>. On-chain state read from Solana mainnet. Built by Tensorust with <a href="https://github.com/Mattbusel/qstate">qstate</a>.</footer>
+</body></html>

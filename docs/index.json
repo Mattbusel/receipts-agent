@@ -1,5 +1,32 @@
 [
  {
+  "folder": "USELESS-Dz9mQ9-20261207T094157",
+  "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+  "name": "USELESS COIN (USELESS)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-07T09:41:57.418Z",
+  "digest": "b085e02b501edcea21425b2cb13334e9b4ecea69c119727fba23a4907fbbbb7b",
+  "anchor": null
+ },
+ {
+  "folder": "Pois-CM65K3-20261207T094137",
+  "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+  "name": "Pois (Pois)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-07T09:41:37.306Z",
+  "digest": "2f6fb1615a28ac643536488e98fcda5d1a6071e263a153b314a854211f0a8675",
+  "anchor": null
+ },
+ {
+  "folder": "AVA-DKu9ky-20261207T094117",
+  "mint": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+  "name": "Ava AI (AVA)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-07T09:41:17.122Z",
+  "digest": "006f9f7e2ede153f7b26b948322ded385ff0c00b9ef5b69ce9ce263bdd7c6c77",
+  "anchor": null
+ },
+ {
   "folder": "QST-AUuCEH-20261207T093927",
   "mint": "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump",
   "name": "QuStream (QST)",
