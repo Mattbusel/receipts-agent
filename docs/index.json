@@ -1,5 +1,41 @@
 [
  {
+  "folder": "mihao-4CxjZy-20261208T021354",
+  "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+  "name": "ni hao cat (mihao)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-08T02:13:54.434Z",
+  "digest": "593191c0af852fe4c3cbaeeb7575c1df4b77993516f1b6f9d536a1029dbbb8a4",
+  "anchor": null
+ },
+ {
+  "folder": "CLAUDIA-2j5SaS-20261208T021334",
+  "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+  "name": "Claudia (CLAUDIA)",
+  "verdict": "NO RED FLAGS FOUND",
+  "generated_at": "2026-12-08T02:13:34.349Z",
+  "digest": "7484afbcff77ad61ae4d51e3d71f0970e56cfe0b248848a4aefec474556d4ada",
+  "anchor": null
+ },
+ {
+  "folder": "Poppy-6SjiDj-20261208T021314",
+  "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+  "name": "Justice For Poppy (Poppy)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-08T02:13:14.244Z",
+  "digest": "331e0934a82677a9bb5ce5c6ab7cc8f4f53f550ed0d47ea1d2fd383125b0315e",
+  "anchor": null
+ },
+ {
+  "folder": "SANTAHAT-4it4au-20261208T021254",
+  "mint": "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru",
+  "name": "Santa Hat (SANTAHAT)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-08T02:12:54.172Z",
+  "digest": "08631c317c1fea3c656770eabe97d2149a0ea0a0af358ff7bf828f509f1defa0",
+  "anchor": null
+ },
+ {
   "folder": "BITCOINER-CiYjMv-20261207T095839",
   "mint": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
   "name": "Bitcoiner (BITCOINER)",
