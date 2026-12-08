@@ -1,5 +1,41 @@
 [
  {
+  "folder": "SATINU-wjtfbq-20261208T184151",
+  "mint": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
+  "name": "Satoshi Inu (SATINU)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-08T18:41:51.876Z",
+  "digest": "80d94e4059e517673dff47a2824937f2d1fcb72ff2973ec1bfa0a659e7668d09",
+  "anchor": null
+ },
+ {
+  "folder": "CATE-Ai66LH-20261208T184132",
+  "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+  "name": "Catecoin (CATE)",
+  "verdict": "NO RED FLAGS FOUND",
+  "generated_at": "2026-12-08T18:41:32.466Z",
+  "digest": "d897b313f58cc9ea7966341baf5383d07f9da30ee3ca836e27f407ff9dec6f8c",
+  "anchor": null
+ },
+ {
+  "folder": "PsyopAnime-2nP9yK-20261208T184113",
+  "mint": "2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump",
+  "name": "PsyopAnime (PsyopAnime)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-08T18:41:13.042Z",
+  "digest": "8363fdbbb2a74454024b1f2cd605d31cd4c435d6cb30af7dda15ebf0a83f3c1c",
+  "anchor": null
+ },
+ {
+  "folder": "LIANG-h649hR-20261208T184053",
+  "mint": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
+  "name": "Justice for Liang Jie Cai (LIANG)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-08T18:40:53.549Z",
+  "digest": "8fb9c0eea407303f3e84f7ef51dfec256eb1ab1bcecb7a38abd127163ba7f5e0",
+  "anchor": null
+ },
+ {
   "folder": "mihao-4CxjZy-20261208T021354",
   "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
   "name": "ni hao cat (mihao)",
