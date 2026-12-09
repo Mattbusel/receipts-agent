@@ -1,5 +1,41 @@
 [
  {
+  "folder": "Poppy-6SjiDj-20261209T113749",
+  "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+  "name": "Justice For Poppy (Poppy)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-09T11:37:49.461Z",
+  "digest": "cd355155ab79d44e12984ce701a3c5af48cb517a9bbbb4a025af76312c97934c",
+  "anchor": null
+ },
+ {
+  "folder": "BITCAT-EiM3h4-20261209T113729",
+  "mint": "EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump",
+  "name": "Bitcoin Cat (BITCAT)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-09T11:37:29.735Z",
+  "digest": "ca2100661e39b7b63ad6b5c7ee8d98f0bba48307fa95c26d8fca012582ea3a19",
+  "anchor": null
+ },
+ {
+  "folder": "RUMORS-CV8u67-20261209T113710",
+  "mint": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
+  "name": "Hearing Rumors (RUMORS)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-09T11:37:10.006Z",
+  "digest": "0e56b982c07b9ee39fabaf3c999d98aacb14e9f325bfc8ca54f850ac67f5ed78",
+  "anchor": null
+ },
+ {
+  "folder": "CLAUDIA-2j5SaS-20261209T113650",
+  "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+  "name": "Claudia (CLAUDIA)",
+  "verdict": "NO RED FLAGS FOUND",
+  "generated_at": "2026-12-09T11:36:50.156Z",
+  "digest": "cd715f7198c925ce1c2887d30e633ea6b71dd539d1f67b72665cf05336ce7013",
+  "anchor": null
+ },
+ {
   "folder": "SATINU-wjtfbq-20261208T184151",
   "mint": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
   "name": "Satoshi Inu (SATINU)",
