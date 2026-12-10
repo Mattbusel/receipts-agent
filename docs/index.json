@@ -1,5 +1,41 @@
 [
  {
+  "folder": "LIANG-h649hR-20261210T031626",
+  "mint": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
+  "name": "Justice for Liang Jie Cai (LIANG)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-10T03:16:26.134Z",
+  "digest": "f434bd3e91ac6ad9738eb5749f4328f6a34e461a22185bfdd908e05902b8c90e",
+  "anchor": null
+ },
+ {
+  "folder": "mihao-4CxjZy-20261210T031605",
+  "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+  "name": "ni hao cat (mihao)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-10T03:16:05.979Z",
+  "digest": "ab7e8221bb98acaeb25fdd927b38146f890644b4d97f25a6c2a1a55ffc5cfa95",
+  "anchor": null
+ },
+ {
+  "folder": "LDR-63SErN-20261210T031545",
+  "mint": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+  "name": "Lean Directory (LDR)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-10T03:15:45.973Z",
+  "digest": "b2edd9116058e976c9b56d72b1086ffb21c36c7d2df9044b1b7b0405e65108c6",
+  "anchor": null
+ },
+ {
+  "folder": "TWO-7jHGjf-20261210T031525",
+  "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+  "name": "TwoStrangers (TWO)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-10T03:15:25.855Z",
+  "digest": "18d6b8f890d6747115ac16106bedefd43a2f066fd32fb71e7974b3493c10a280",
+  "anchor": null
+ },
+ {
   "folder": "Poppy-6SjiDj-20261209T113749",
   "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
   "name": "Justice For Poppy (Poppy)",
