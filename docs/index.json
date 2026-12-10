@@ -1,5 +1,41 @@
 [
  {
+  "folder": "CLAUDIA-2j5SaS-20261210T225918",
+  "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+  "name": "Claudia (CLAUDIA)",
+  "verdict": "NO RED FLAGS FOUND",
+  "generated_at": "2026-12-10T22:59:18.106Z",
+  "digest": "f955d3b36ef80ef4606216406ee237ad444b2c0fb9769116bccd078723255b65",
+  "anchor": null
+ },
+ {
+  "folder": "STONK-6GmAFS-20261210T225858",
+  "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+  "name": "STONK (STONK)",
+  "verdict": "NO RED FLAGS FOUND",
+  "generated_at": "2026-12-10T22:58:58.120Z",
+  "digest": "5085f5641de4f38cdf7aa8c3b368c955b0cf8b890cdc3fe0aa8f2ce67d2d1ee9",
+  "anchor": null
+ },
+ {
+  "folder": "TripleT-J8PSdN-20261210T225837",
+  "mint": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+  "name": "Tung Tung Tung Sahur (TripleT)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-10T22:58:37.592Z",
+  "digest": "91e94d584978f3ea1cf1bae279d69f8b79e0081b3881bb2df35776841ac3b985",
+  "anchor": null
+ },
+ {
+  "folder": "QEPE-A5uLjx-20261210T225817",
+  "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+  "name": "Quantum Pepe (QEPE)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-10T22:58:17.510Z",
+  "digest": "1553929dc0c7cc9b6a4daf513e5690eeeb067f22b8a5ca3ad6a675c790a00b1a",
+  "anchor": null
+ },
+ {
   "folder": "LIANG-h649hR-20261210T031626",
   "mint": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
   "name": "Justice for Liang Jie Cai (LIANG)",
