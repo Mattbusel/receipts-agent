@@ -1,5 +1,41 @@
 [
  {
+  "folder": "MOONCAT-HrXVHg-20261211T151933",
+  "mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+  "name": "MOONCAT (MOONCAT)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-11T15:19:33.180Z",
+  "digest": "f21c90ee16cdfe9cebaa2b057b7c96e16cc30e3c312873fd8e52127175163c10",
+  "anchor": null
+ },
+ {
+  "folder": "bob-A3H3i6-20261211T151912",
+  "mint": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+  "name": "bob (bob)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-11T15:19:12.853Z",
+  "digest": "a45e06c73936788893658644a96275e2622233620481701d892d5a1079583bfc",
+  "anchor": null
+ },
+ {
+  "folder": "TWO-7jHGjf-20261211T151852",
+  "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+  "name": "TwoStrangers (TWO)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-11T15:18:52.313Z",
+  "digest": "b1de714532bdb7d3dec0ecba87b5ca4a42369e89e27c9411bdb08306074efbef",
+  "anchor": null
+ },
+ {
+  "folder": "Punch-NV2RYH-20261211T151831",
+  "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+  "name": "パンチ (Punch)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-11T15:18:31.721Z",
+  "digest": "d8ca5451d15001f6ae0e16cc83f7f12bf4e1ffca0ccc0b1522c148cd73c48f10",
+  "anchor": null
+ },
+ {
   "folder": "CLAUDIA-2j5SaS-20261210T225918",
   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
   "name": "Claudia (CLAUDIA)",

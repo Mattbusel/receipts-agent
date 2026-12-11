@@ -1,0 +1,543 @@
+{
+ "payload": {
+  "format": "receipts-memo/1",
+  "facts_version": "receipts-facts/1",
+  "agent": {
+   "name": "Receipts",
+   "version": "0.1.0",
+   "by": "Tensorust LLC",
+   "source": "https://github.com/Mattbusel/receipts-agent"
+  },
+  "subject": {
+   "chain": "solana",
+   "mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH"
+  },
+  "generated_at": "2026-12-11T15:19:33.180Z",
+  "policy": {
+   "version": "receipts-policy/1",
+   "min_liquidity_usd_high": 50000,
+   "min_liquidity_usd_medium": 250000,
+   "min_liquidity_to_fdv_pct": 1,
+   "max_top10_pct_medium": 50,
+   "max_top10_pct_high": 80,
+   "max_developer_pct": 10,
+   "min_pool_age_days": 3,
+   "max_price_spread_pct": 5,
+   "max_drawdown_pct": 50,
+   "min_gt_score": 30,
+   "max_supply_diff_pct": 1,
+   "max_volume_to_liquidity": 10
+  },
+  "evidence": [
+   {
+    "id": "E01",
+    "kind": "cg.token",
+    "source": "coingecko",
+    "method": "GET",
+    "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+    "params": {},
+    "http_status": 200,
+    "fetched_at": "2026-12-11T15:19:13.551Z",
+    "bytes": 1021,
+    "sha256": "9459c5f940ddce7c0bf6e8054aa2c4dc48fa07abc69805d392915d590f794b3b"
+   },
+   {
+    "id": "E02",
+    "kind": "cg.token_info",
+    "source": "coingecko",
+    "method": "GET",
+    "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH/info",
+    "params": {},
+    "http_status": 200,
+    "fetched_at": "2026-12-11T15:19:13.706Z",
+    "bytes": 1511,
+    "sha256": "fbbf49fd471f4a4658f8c06b2fd7d04ab7db874b6dacfdd3aab76890bb1605ed"
+   },
+   {
+    "id": "E03",
+    "kind": "cg.top_holders",
+    "source": "coingecko",
+    "method": "GET",
+    "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH/top_holders",
+    "params": {},
+    "http_status": 200,
+    "fetched_at": "2026-12-11T15:19:13.840Z",
+    "bytes": 1653,
+    "sha256": "a393a0b88c23c8967b6922cca761eadbdbfa330d32658b7e2721e0d5b3cd51ce"
+   },
+   {
+    "id": "E04",
+    "kind": "cg.token_pools",
+    "source": "coingecko",
+    "method": "GET",
+    "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH/pools?page=1",
+    "params": {
+     "page": 1
+    },
+    "http_status": 200,
+    "fetched_at": "2026-12-11T15:19:14.074Z",
+    "bytes": 32522,
+    "sha256": "183e9231b61dfbd854d48103fb8b17a5a74728f5c7e436395458cfd05e55a409"
+   },
+   {
+    "id": "E05",
+    "kind": "cg.pool_ohlcv_day",
+    "source": "coingecko",
+    "method": "GET",
+    "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/pools/1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH/ohlcv/day?aggregate=1&limit=31&currency=usd&token=base",
+    "params": {
+     "aggregate": 1,
+     "limit": 31,
+     "currency": "usd",
+     "token": "base"
+    },
+    "http_status": 200,
+    "fetched_at": "2026-12-11T15:19:14.243Z",
+    "bytes": 529,
+    "sha256": "6fb44cde0f53acd5afc64ad58dd78378f43c93410066ca08b983e2f708687428"
+   },
+   {
+    "id": "E06",
+    "kind": "rpc.mint",
+    "source": "solana-rpc",
+    "method": "POST getAccountInfo",
+    "url": "https://api.mainnet-beta.solana.com/",
+    "params": [
+     "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+     {
+      "encoding": "jsonParsed",
+      "commitment": "finalized"
+     }
+    ],
+    "http_status": 200,
+    "fetched_at": "2026-12-11T15:19:14.413Z",
+    "bytes": 830,
+    "sha256": "3ceeee7e75cc5f6521ccf7d200ed846d5c48a3aea8606ba9d1e4fcdfd0abce6f"
+   }
+  ],
+  "facts": [
+   {
+    "key": "cg.name",
+    "label": "Name / symbol (Coingecko)",
+    "value": "MOONCAT (MOONCAT)",
+    "unit": "text",
+    "display": "MOONCAT (MOONCAT)",
+    "evidence": [
+     "E01"
+    ],
+    "how": "data.attributes.name, .symbol"
+   },
+   {
+    "key": "cg.price_usd",
+    "label": "Price (Coingecko onchain)",
+    "value": 0.0003664132048,
+    "unit": "usd",
+    "display": "$0.0003664",
+    "evidence": [
+     "E01"
+    ],
+    "how": "data.attributes.price_usd"
+   },
+   {
+    "key": "cg.fdv_usd",
+    "label": "Fully diluted valuation",
+    "value": 360109.3,
+    "unit": "usd",
+    "display": "$360.1K",
+    "evidence": [
+     "E01"
+    ],
+    "how": "data.attributes.fdv_usd"
+   },
+   {
+    "key": "cg.market_cap_usd",
+    "label": "Market cap",
+    "value": null,
+    "unit": "usd",
+    "display": "n/a",
+    "evidence": [
+     "E01"
+    ],
+    "how": "data.attributes.market_cap_usd (null when Coingecko has no circulating supply)"
+   },
+   {
+    "key": "cg.total_reserve_usd",
+    "label": "DEX liquidity, all pools",
+    "value": 41181.72,
+    "unit": "usd",
+    "display": "$41.2K",
+    "evidence": [
+     "E01"
+    ],
+    "how": "data.attributes.total_reserve_in_usd"
+   },
+   {
+    "key": "cg.volume_24h_usd",
+    "label": "24h DEX volume",
+    "value": 5903481.07,
+    "unit": "usd",
+    "display": "$5.90M",
+    "evidence": [
+     "E01"
+    ],
+    "how": "data.attributes.volume_usd.h24"
+   },
+   {
+    "key": "cg.total_supply",
+    "label": "Total supply (Coingecko)",
+    "value": 982795630.4054,
+    "unit": "tokens",
+    "display": "982,795,630.41",
+    "evidence": [
+     "E01"
+    ],
+    "how": "data.attributes.normalized_total_supply"
+   },
+   {
+    "key": "cg.coin_id",
+    "label": "Coingecko coin page",
+    "value": "not listed",
+    "unit": "text",
+    "display": "not listed",
+    "evidence": [
+     "E01"
+    ],
+    "how": "data.attributes.coingecko_coin_id"
+   },
+   {
+    "key": "calc.volume_to_liquidity",
+    "label": "24h volume / liquidity",
+    "value": 143.35,
+    "unit": "ratio",
+    "display": "143.35x",
+    "evidence": [
+     "E01"
+    ],
+    "how": "volume_usd.h24 / total_reserve_in_usd"
+   },
+   {
+    "key": "calc.liquidity_to_fdv_pct",
+    "label": "Liquidity / FDV",
+    "value": 11.4359,
+    "unit": "pct",
+    "display": "11.44%",
+    "evidence": [
+     "E01"
+    ],
+    "how": "total_reserve_in_usd / fdv_usd x 100"
+   },
+   {
+    "key": "cg.gt_score",
+    "label": "GeckoTerminal score",
+    "value": 65.7,
+    "unit": "score",
+    "display": "65.7/100",
+    "evidence": [
+     "E02"
+    ],
+    "how": "data.attributes.gt_score"
+   },
+   {
+    "key": "cg.holders_count",
+    "label": "Holder count",
+    "value": 4748,
+    "unit": "count",
+    "display": "4,748",
+    "evidence": [
+     "E02"
+    ],
+    "how": "data.attributes.holders.count"
+   },
+   {
+    "key": "cg.top10_pct",
+    "label": "Top 10 holders' share",
+    "value": 24.49,
+    "unit": "pct",
+    "display": "24.49%",
+    "evidence": [
+     "E02"
+    ],
+    "how": "data.attributes.holders.distribution_percentage.top_10"
+   },
+   {
+    "key": "cg.developer_holding_pct",
+    "label": "Developer wallet holding",
+    "value": null,
+    "unit": "pct",
+    "display": "n/a",
+    "evidence": [
+     "E02"
+    ],
+    "how": "data.attributes.developer_holding_percentage"
+   },
+   {
+    "key": "cg.mint_authority",
+    "label": "Mint authority (Coingecko)",
+    "value": "unknown",
+    "unit": "text",
+    "display": "unknown",
+    "evidence": [
+     "E02"
+    ],
+    "how": "data.attributes.mint_authority"
+   },
+   {
+    "key": "cg.freeze_authority",
+    "label": "Freeze authority (Coingecko)",
+    "value": "unknown",
+    "unit": "text",
+    "display": "unknown",
+    "evidence": [
+     "E02"
+    ],
+    "how": "data.attributes.freeze_authority"
+   },
+   {
+    "key": "cg.is_honeypot",
+    "label": "Honeypot flag (Coingecko)",
+    "value": "unknown",
+    "unit": "text",
+    "display": "unknown",
+    "evidence": [
+     "E02"
+    ],
+    "how": "data.attributes.is_honeypot"
+   },
+   {
+    "key": "cg.top1_holder_pct",
+    "label": "Largest holder's share",
+    "value": 7.97,
+    "unit": "pct",
+    "display": "7.97%",
+    "evidence": [
+     "E03"
+    ],
+    "how": "holders[0].percentage"
+   },
+   {
+    "key": "cg.top1_holder",
+    "label": "Largest holder address",
+    "value": "1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
+    "unit": "text",
+    "display": "1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
+    "evidence": [
+     "E03"
+    ],
+    "how": "holders[0].address"
+   },
+   {
+    "key": "cg.pools_listed",
+    "label": "Pools on first page",
+    "value": 20,
+    "unit": "count",
+    "display": "20",
+    "evidence": [
+     "E04"
+    ],
+    "how": "len(data)"
+   },
+   {
+    "key": "cg.top_pool",
+    "label": "Deepest pool",
+    "value": "MOONCAT / WBTC on pumpswap (1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH)",
+    "unit": "text",
+    "display": "MOONCAT / WBTC on pumpswap (1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH)",
+    "evidence": [
+     "E04"
+    ],
+    "how": "max reserve_in_usd"
+   },
+   {
+    "key": "cg.top_pool_reserve_usd",
+    "label": "Deepest pool liquidity",
+    "value": 59922.03,
+    "unit": "usd",
+    "display": "$59.9K",
+    "evidence": [
+     "E04"
+    ],
+    "how": "max reserve_in_usd"
+   },
+   {
+    "key": "calc.oldest_pool_age_days",
+    "label": "Oldest listed pool age",
+    "value": 0.6,
+    "unit": "days",
+    "display": "0.6 days",
+    "evidence": [
+     "E04"
+    ],
+    "how": "evidence fetched_at - min(pool_created_at)"
+   },
+   {
+    "key": "calc.price_spread_pct",
+    "label": "Price spread across pools >= $10K liquidity",
+    "value": 3.771,
+    "unit": "pct",
+    "display": "3.77%",
+    "evidence": [
+     "E04"
+    ],
+    "how": "(max - min) / min of the token's USD price (base or quote side) over pools with reserve >= $10K"
+   },
+   {
+    "key": "calc.ohlcv_days",
+    "label": "Daily candles available (deepest pool)",
+    "value": 1,
+    "unit": "count",
+    "display": "1",
+    "evidence": [
+     "E05"
+    ],
+    "how": "len(ohlcv_list)"
+   },
+   {
+    "key": "rpc.program",
+    "label": "Token program (Solana)",
+    "value": "spl-token-2022",
+    "unit": "text",
+    "display": "spl-token-2022",
+    "evidence": [
+     "E06"
+    ],
+    "how": "result.value.data.program"
+   },
+   {
+    "key": "rpc.mint_authority",
+    "label": "Mint authority (Solana mint account)",
+    "value": "none (revoked)",
+    "unit": "text",
+    "display": "none (revoked)",
+    "evidence": [
+     "E06"
+    ],
+    "how": "parsed.info.mintAuthority"
+   },
+   {
+    "key": "rpc.freeze_authority",
+    "label": "Freeze authority (Solana mint account)",
+    "value": "none (revoked)",
+    "unit": "text",
+    "display": "none (revoked)",
+    "evidence": [
+     "E06"
+    ],
+    "how": "parsed.info.freezeAuthority"
+   },
+   {
+    "key": "rpc.supply",
+    "label": "Supply (Solana mint account)",
+    "value": 982795332.104,
+    "unit": "tokens",
+    "display": "982,795,332.1",
+    "evidence": [
+     "E06"
+    ],
+    "how": "parsed.info.supply / 10^decimals"
+   },
+   {
+    "key": "rpc.extensions",
+    "label": "Token-2022 extensions",
+    "value": "metadataPointer, tokenMetadata",
+    "unit": "text",
+    "display": "metadataPointer, tokenMetadata",
+    "evidence": [
+     "E06"
+    ],
+    "how": "parsed.info.extensions[].extension"
+   },
+   {
+    "key": "check.mint_authority_agrees",
+    "label": "Mint authority: Coingecko vs chain",
+    "value": "Coingecko unknown",
+    "unit": "text",
+    "display": "Coingecko unknown",
+    "evidence": [
+     "E02",
+     "E06"
+    ],
+    "how": "token_info.mint_authority ('yes'/'no') vs mintAuthority != null"
+   },
+   {
+    "key": "check.freeze_authority_agrees",
+    "label": "Freeze authority: Coingecko vs chain",
+    "value": "Coingecko unknown",
+    "unit": "text",
+    "display": "Coingecko unknown",
+    "evidence": [
+     "E02",
+     "E06"
+    ],
+    "how": "token_info.freeze_authority vs freezeAuthority != null"
+   },
+   {
+    "key": "check.supply_diff_pct",
+    "label": "Supply difference: Coingecko vs chain",
+    "value": 0,
+    "unit": "pct",
+    "display": "0.00%",
+    "evidence": [
+     "E01",
+     "E06"
+    ],
+    "how": "|cg normalized_total_supply - chain supply| / chain supply"
+   },
+   {
+    "key": "check.decimals_agree",
+    "label": "Decimals: Coingecko vs chain",
+    "value": "agree",
+    "unit": "text",
+    "display": "agree",
+    "evidence": [
+     "E01",
+     "E06"
+    ],
+    "how": "cg decimals == chain decimals"
+   }
+  ],
+  "findings": [
+   {
+    "severity": "high",
+    "title": "DEX liquidity is below $50,000.",
+    "facts": [
+     "cg.total_reserve_usd"
+    ]
+   },
+   {
+    "severity": "medium",
+    "title": "24h volume is more than 10x the pool liquidity: heavy churn, bots or wash trading are likely.",
+    "facts": [
+     "calc.volume_to_liquidity",
+     "cg.volume_24h_usd",
+     "cg.total_reserve_usd"
+    ]
+   },
+   {
+    "severity": "medium",
+    "title": "Oldest pool is younger than 3 days: no trading history to judge.",
+    "facts": [
+     "calc.oldest_pool_age_days"
+    ]
+   }
+  ],
+  "verdict": "HIGH RISK"
+ },
+ "digest_sha256": "f21c90ee16cdfe9cebaa2b057b7c96e16cc30e3c312873fd8e52127175163c10",
+ "signatures": {
+  "qstate": {
+   "library": "qstate 0.1.0 (crates.io), WASM build from github.com/Mattbusel/qstate-notary",
+   "suite": "mldsa65+slh-sha2-128s",
+   "suite_name": "ML-DSA-65 + SLH-DSA-SHA2-128s",
+   "fips_context": "receipts.memo.v1",
+   "public_key_b64": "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",
+   "fingerprint": "de5da54fe090083f32d90e02d67c82b02fe84ac06fc863155976eb682139ab2b",
+   "signature_b64": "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",
+   "sign_ms": 532
+  },
+  "solana_ed25519": {
+   "pubkey": "ESSaePaaAgtScxLB7K5mZUSg4mvJV1kNyTYyBmsFnYXx",
+   "signature_b58": "4HMG5fwWhWCimL1yXWqcKXnuCUWEf2DjtFQWmVe3xhJ2XgMirMLsfnSDyNkcuPERhsuwwvahTSSRPgLaBShcdsgV"
+  }
+ },
+ "anchors": []
+}
