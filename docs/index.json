@@ -1,5 +1,41 @@
 [
  {
+  "folder": "QEPE-A5uLjx-20261212T094352",
+  "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+  "name": "Quantum Pepe (QEPE)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-12T09:43:52.215Z",
+  "digest": "9715ba00c1309da1d50f64d77e99d24962e8bccdb5db3f285a839a77a6b85486",
+  "anchor": null
+ },
+ {
+  "folder": "CALYPSO-HSvdX4-20261212T094332",
+  "mint": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+  "name": "Claudeligula (CALYPSO)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-12T09:43:32.153Z",
+  "digest": "3e80ade7c3d6d366f8c3da3bd6ca0fb0382668e3b7dd92f2f2c2b204b63e247e",
+  "anchor": null
+ },
+ {
+  "folder": "BEAT-3yEaii-20261212T094312",
+  "mint": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+  "name": "Heartbeat (BEAT)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-12T09:43:12.177Z",
+  "digest": "732f5b8a1b62fad8dd4af932c8b41969257bc6146ad8b8b9965324254cc0e6cb",
+  "anchor": null
+ },
+ {
+  "folder": "PENGUIN-8Jx8AA-20261212T094251",
+  "mint": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+  "name": "Nietzschean Penguin (PENGUIN)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-12T09:42:51.949Z",
+  "digest": "e3492543b0b05a7d9ec56cc7c9fe1bf77e42b167d8f83cf7812bac8fc44c6354",
+  "anchor": null
+ },
+ {
   "folder": "MOONCAT-HrXVHg-20261211T151933",
   "mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
   "name": "MOONCAT (MOONCAT)",
