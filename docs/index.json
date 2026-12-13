@@ -1,5 +1,41 @@
 [
  {
+  "folder": "hacked-FK7bc3-20261213T043730",
+  "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
+  "name": "hacked (hacked)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-13T04:37:30.951Z",
+  "digest": "f9450f0d34bf3cd346644ff3d3cd18f0ff9112f8ad7c07282db40c1198ada1d9",
+  "anchor": null
+ },
+ {
+  "folder": "FAUCAT-AUNQGC-20261213T043711",
+  "mint": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
+  "name": "Faucat (FAUCAT)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-13T04:37:11.289Z",
+  "digest": "cc5b051c85e293cbbfee3ad591eba51f8b5519a2e29c055a83956158de6fd04b",
+  "anchor": null
+ },
+ {
+  "folder": "Punch-NV2RYH-20261213T043651",
+  "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+  "name": "パンチ (Punch)",
+  "verdict": "NO RED FLAGS FOUND",
+  "generated_at": "2026-12-13T04:36:51.637Z",
+  "digest": "cdccd5a0df7250739383f88551a8a64a8af3922a2e61ac09186f0453f1ad1c13",
+  "anchor": null
+ },
+ {
+  "folder": "CONCENTRIC-AejoXu-20261213T043631",
+  "mint": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
+  "name": "Concentric (CONCENTRIC)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-13T04:36:31.817Z",
+  "digest": "8d91ab3432e8d31944ea6f5cc6ac95b6edd6d3d5fcc2ee04f6c330e63412a37c",
+  "anchor": null
+ },
+ {
   "folder": "QEPE-A5uLjx-20261212T094352",
   "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
   "name": "Quantum Pepe (QEPE)",
