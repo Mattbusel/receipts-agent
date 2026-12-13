@@ -1,5 +1,41 @@
 [
  {
+  "folder": "AgenC-5yC9BM-20261213T215222",
+  "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+  "name": "AgenC (AgenC)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-13T21:52:22.418Z",
+  "digest": "6fe7e4d49f21e163c7aa00710703e56203e0f8424001a493829c738f5ef8fa78",
+  "anchor": null
+ },
+ {
+  "folder": "TWO-7jHGjf-20261213T215202",
+  "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+  "name": "TwoStrangers (TWO)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-13T21:52:02.522Z",
+  "digest": "40e62ba987e9b5e43e34ae4a0a14e60b6a7924094388c3ce257864ec0e9ea636",
+  "anchor": null
+ },
+ {
+  "folder": "BRUME-6rSz9p-20261213T215142",
+  "mint": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump",
+  "name": "Brume (BRUME)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-13T21:51:42.629Z",
+  "digest": "f2eb1bff9031b239de19178d09162d6c9a1c5884aa7f3b67a99387540d05cf24",
+  "anchor": null
+ },
+ {
+  "folder": "BEAT-3yEaii-20261213T215122",
+  "mint": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+  "name": "Heartbeat (BEAT)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-13T21:51:22.543Z",
+  "digest": "4f1cf3133a6c73cf85f064dd29bcf0ea371485b634ab8a942d6e670d82b702e4",
+  "anchor": null
+ },
+ {
   "folder": "hacked-FK7bc3-20261213T043730",
   "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
   "name": "hacked (hacked)",
