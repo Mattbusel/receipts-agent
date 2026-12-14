@@ -1,5 +1,41 @@
 [
  {
+  "folder": "Punch-NV2RYH-20261214T142345",
+  "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+  "name": "パンチ (Punch)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-14T14:23:45.513Z",
+  "digest": "5a8ceea21de713cad973176f886f41173a5617151730704b6712085e7d657bed",
+  "anchor": null
+ },
+ {
+  "folder": "snowball-Gbu7JA-20261214T142325",
+  "mint": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump",
+  "name": "snowball (snowball)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-14T14:23:25.382Z",
+  "digest": "41b131dc0326bd63816db914021ad9fdcbd8d87aba706cffffe95eb92a3f8c96",
+  "anchor": null
+ },
+ {
+  "folder": "PENGUIN-8Jx8AA-20261214T142305",
+  "mint": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+  "name": "Nietzschean Penguin (PENGUIN)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-14T14:23:05.492Z",
+  "digest": "8b9d9865ffba41f0a425083bc6998f4212fd8075248543ce20ce6fad8605d8dc",
+  "anchor": null
+ },
+ {
+  "folder": "BROK-2eqFvL-20261214T142245",
+  "mint": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+  "name": "Brok (BROK)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-14T14:22:45.441Z",
+  "digest": "98ffee21eaf06a349cd4bab623d09f5ff3029daf8b66a6d99135993b396ac138",
+  "anchor": null
+ },
+ {
   "folder": "AgenC-5yC9BM-20261213T215222",
   "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
   "name": "AgenC (AgenC)",
