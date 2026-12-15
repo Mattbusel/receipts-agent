@@ -1,5 +1,41 @@
 [
  {
+  "folder": "HAMX-Qs37PW-20261215T140410",
+  "mint": "Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump",
+  "name": "HAMX (HAMX)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-15T14:04:10.764Z",
+  "digest": "3e0939fb4fa12ec01c9de083015aa4b67a492815308e66960553e71d372cd91d",
+  "anchor": null
+ },
+ {
+  "folder": "AgenC-5yC9BM-20261215T140350",
+  "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+  "name": "AgenC (AgenC)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-15T14:03:50.760Z",
+  "digest": "72e7ca01d861508b12467509f3036a98366263469f6d0cbef267d3ee0b170bd0",
+  "anchor": null
+ },
+ {
+  "folder": "SKYNET-2s9ycN-20261215T140330",
+  "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+  "name": "Skynet (SKYNET)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-15T14:03:30.764Z",
+  "digest": "ec1ffbac0270f7c1c81b7143f000e6be66ab66e1c0e3462730c7e95951dce7d8",
+  "anchor": null
+ },
+ {
+  "folder": "TWO-7jHGjf-20261215T140310",
+  "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+  "name": "TwoStrangers (TWO)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-15T14:03:10.509Z",
+  "digest": "5de780605f6555983016f5af994ae4c2eb70c060064e17a29ede83af468595f9",
+  "anchor": null
+ },
+ {
   "folder": "Punch-NV2RYH-20261214T142345",
   "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
   "name": "パンチ (Punch)",
