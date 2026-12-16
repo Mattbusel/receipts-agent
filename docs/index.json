@@ -1,5 +1,41 @@
 [
  {
+  "folder": "NOVA-AnAL9Q-20261216T084127",
+  "mint": "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump",
+  "name": "nova popstar (NOVA)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-16T08:41:27.904Z",
+  "digest": "64623661be7aef291d0884d124f167f3600e5b8ac1819378d0b402fc6ca43f8d",
+  "anchor": null
+ },
+ {
+  "folder": "LAST-5o84Ya-20261216T084107",
+  "mint": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump",
+  "name": "lastcountry (LAST)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-16T08:41:07.712Z",
+  "digest": "0d99cec8cd3072ba20f6d850f870c57ac1b150cc09fdc4d0df869926ced4d5d1",
+  "anchor": null
+ },
+ {
+  "folder": "BROK-2eqFvL-20261216T084047",
+  "mint": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+  "name": "Brok (BROK)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-16T08:40:47.346Z",
+  "digest": "28fb4ecfb4087078e42ec64edc1154eed1f84da5c1c1d458607b3a7801c4352c",
+  "anchor": null
+ },
+ {
+  "folder": "DMR-63hc4n-20261216T084026",
+  "mint": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
+  "name": "DeadManRolln (DMR)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-16T08:40:26.879Z",
+  "digest": "884f335a881cc38080f8b6bbb5aa3143376282e9793ab7a1f7e5cbb81fa959ba",
+  "anchor": null
+ },
+ {
   "folder": "HAMX-Qs37PW-20261215T140410",
   "mint": "Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump",
   "name": "HAMX (HAMX)",
