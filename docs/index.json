@@ -1,5 +1,41 @@
 [
  {
+  "folder": "Achi-7vyEg5-20261216T211155",
+  "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+  "name": "Achi (Achi)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-16T21:11:55.257Z",
+  "digest": "3d6a62d3c18f6463ad46dc829e9bb117bb1536eaba3a5516e8b3ebddbb36bb60",
+  "anchor": null
+ },
+ {
+  "folder": "JOB-9Pq7aL-20261216T211135",
+  "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+  "name": "DogWifJob (JOB)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-16T21:11:35.404Z",
+  "digest": "c45bc85dc3aa012f1d4224b3d65cdddf2fbbcb424ea15306dd069f71ef5a3bc8",
+  "anchor": null
+ },
+ {
+  "folder": "jellyjelly-FeR8VB-20261216T211115",
+  "mint": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
+  "name": "jelly-my-jelly (jellyjelly)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-16T21:11:15.435Z",
+  "digest": "1aeab3f68d672f19c204cd10033241644527b37d99ad77059f2f4f16e9244fe0",
+  "anchor": null
+ },
+ {
+  "folder": "AgenC-5yC9BM-20261216T211055",
+  "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+  "name": "AgenC (AgenC)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-16T21:10:55.339Z",
+  "digest": "65c1fd3d6198bb0f4916ffdc23e4c8a497ecb5d717514c0749fc5235453b1c60",
+  "anchor": null
+ },
+ {
   "folder": "NOVA-AnAL9Q-20261216T084127",
   "mint": "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump",
   "name": "nova popstar (NOVA)",
