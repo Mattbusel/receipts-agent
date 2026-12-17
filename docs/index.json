@@ -1,5 +1,41 @@
 [
  {
+  "folder": "TWO-7jHGjf-20261217T060148",
+  "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+  "name": "TwoStrangers (TWO)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-17T06:01:48.819Z",
+  "digest": "e97707f57440966d828ad2e0988969cea57d8e72909233c1de91023c9041b452",
+  "anchor": null
+ },
+ {
+  "folder": "Pnut-2qEHjD-20261217T060128",
+  "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+  "name": "Peanut the Squirrel (Pnut)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-17T06:01:28.533Z",
+  "digest": "d873868738d1cbc7337a85e69ff8f88ac03be00602fa1a25f324bdda4f39a6e7",
+  "anchor": null
+ },
+ {
+  "folder": "NOAH-5ncjxr-20261217T060108",
+  "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
+  "name": "TryNoah.ai (NOAH)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-17T06:01:08.489Z",
+  "digest": "993b9a667e44fa9f3a2b1617a9f37a7e4e78ab029a4edad03389a8188e4b31da",
+  "anchor": null
+ },
+ {
+  "folder": "BROK-AhEQuw-20261217T060048",
+  "mint": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
+  "name": "Brok (BROK)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-17T06:00:48.496Z",
+  "digest": "945e31f874a343e01d9a72955b464bb65f0d3b4d6c1179a5bcd1f7bb38938ce5",
+  "anchor": null
+ },
+ {
   "folder": "Achi-7vyEg5-20261216T211155",
   "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
   "name": "Achi (Achi)",
