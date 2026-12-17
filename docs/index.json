@@ -1,5 +1,41 @@
 [
  {
+  "folder": "CLAUDIA-2j5SaS-20261217T221320",
+  "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+  "name": "Claudia (CLAUDIA)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-17T22:13:20.937Z",
+  "digest": "86427a8b86bb04a3661f58ea7bea0b1f2b5e6f37715f8950370d416515856184",
+  "anchor": null
+ },
+ {
+  "folder": "Achi-7vyEg5-20261217T221300",
+  "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+  "name": "Achi (Achi)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-17T22:13:00.127Z",
+  "digest": "70ab535a6bbc96363f7e9acbc63bcf468fac996615c150099087a90209b40fe2",
+  "anchor": null
+ },
+ {
+  "folder": "jellyjelly-FeR8VB-20261217T221239",
+  "mint": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
+  "name": "jelly-my-jelly (jellyjelly)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-17T22:12:39.824Z",
+  "digest": "0abb7ddcf46734a58ee10410a79ac7b294696eb17d87f198fd2e3a177a51271e",
+  "anchor": null
+ },
+ {
+  "folder": "AgenC-5yC9BM-20261217T221219",
+  "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+  "name": "AgenC (AgenC)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-17T22:12:19.465Z",
+  "digest": "fa9b837f12883d25f1cb99df83c3a38812381e02de511a86c9fb1fd93bad61b5",
+  "anchor": null
+ },
+ {
   "folder": "SKYNET-2s9ycN-20261217T132049",
   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
   "name": "Skynet (SKYNET)",
