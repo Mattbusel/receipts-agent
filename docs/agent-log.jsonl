@@ -602,3 +602,35 @@
 {"at":"2026-12-17T06:01:09.142Z","mint":"5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt","pool":"NOAH / SOL","source":"trending","decision":"investigated","verdict":"CAUTION","high_findings":0,"memo":"NOAH-5ncjxr-20261217T060108","digest":"993b9a667e44fa9f3a2b1617a9f37a7e4e78ab029a4edad03389a8188e4b31da","anchor":null}
 {"at":"2026-12-17T06:01:29.181Z","mint":"2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump","pool":"Pnut / SOL","source":"trending","decision":"investigated","verdict":"CAUTION","high_findings":0,"memo":"Pnut-2qEHjD-20261217T060128","digest":"d873868738d1cbc7337a85e69ff8f88ac03be00602fa1a25f324bdda4f39a6e7","anchor":null}
 {"at":"2026-12-17T06:01:49.466Z","mint":"7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump","pool":"TWO / SOL","source":"trending","decision":"investigated","verdict":"CAUTION","high_findings":0,"memo":"TWO-7jHGjf-20261217T060148","digest":"e97707f57440966d828ad2e0988969cea57d8e72909233c1de91023c9041b452","anchor":null}
+{"at":"2026-12-17T13:19:30.644Z","mint":"8i51XNNpGaKaj4G4nDdmQh95v4FKAxw8mhtaRoKd9tE8","pool":"TETSUO / SOL","source":"trending","decision":"deferred: cycle budget used"}
+{"at":"2026-12-17T13:19:30.644Z","mint":"F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump","pool":"DRKT / SOL","source":"trending","decision":"deferred: cycle budget used"}
+{"at":"2026-12-17T13:19:30.644Z","mint":"2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM","pool":"CLAUDIA / SOL","source":"trending","decision":"deferred: cycle budget used"}
+{"at":"2026-12-17T13:19:30.644Z","mint":"63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump","pool":"DMR / SOL","source":"trending","decision":"deferred: cycle budget used"}
+{"at":"2026-12-17T13:19:30.644Z","mint":"38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump","pool":"JIMMY / SOL","source":"trending","decision":"deferred: cycle budget used"}
+{"at":"2026-12-17T13:19:30.644Z","mint":"7TQR99HRSvHBV5eqW57AMFjmtEch28bxuzuKAcasQo5c","pool":"Blanda / SOL","source":"trending","decision":"deferred: cycle budget used"}
+{"at":"2026-12-17T13:19:30.644Z","mint":"8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump","pool":"PENGUIN / SOL","source":"trending","decision":"deferred: cycle budget used"}
+{"at":"2026-12-17T13:19:30.644Z","mint":"CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH","pool":"LAURA / WBTC","source":"trending","decision":"deferred: cycle budget used"}
+{"at":"2026-12-17T13:19:30.644Z","mint":"CebEWqqJ64mFZJ1qPv5YRNWxp8nxuQwQF59Ewcb3bonk","pool":"Ifreeze / SOL","source":"new","decision":"deferred: cycle budget used"}
+{"at":"2026-12-17T13:19:30.644Z","mint":"3KKggapqd92jL5Bm74xy22AmWhjg1KhuamC7JpFjpump","pool":"Fox / SOL","source":"new","decision":"skipped: pool liquidity $332 < $5000"}
+{"at":"2026-12-17T13:19:30.644Z","mint":"2Mqf2UHVASh2zgn23ayLyKBwoaFR5hHbKpxXSwM4r5oZ","pool":"Claude / SOL","source":"new","decision":"skipped: pool liquidity $4923 < $5000"}
+{"at":"2026-12-17T13:19:30.644Z","mint":"5LWcsxz8A1Wpehmt8tXu93zmx2E4PqkLHT7KvKeapump","pool":"ELIZABETH / SOL","source":"new","decision":"skipped: pool liquidity $1351 < $5000"}
+{"at":"2026-12-17T13:19:30.644Z","mint":"B5gKyWxgcaCDgGsdXssqZuqJ4tgfzQBbX69HbC2spump","pool":"VETO / DJT","source":"new","decision":"skipped: pool liquidity $2731 < $5000"}
+{"at":"2026-12-17T13:19:30.645Z","mint":"3EsQHc6Y1EqcsmJZsTnJ2QDXX5EMFz6uVjs5Qx2vp4SV","pool":"太空猫 / SOL","source":"new","decision":"deferred: cycle budget used"}
+{"at":"2026-12-17T13:19:30.645Z","mint":"5hRP9dHxVxqRfwFMGy3ea2cXmsjz6q4K6AhSEKD8Exft","pool":"Stenks53 / SOL","source":"new","decision":"skipped: pool liquidity $1090 < $5000"}
+{"at":"2026-12-17T13:19:30.645Z","mint":"AKZTpxH4AKQ69CTFXqdFWwA2bszZjKxPsAY3p39M18Ph","pool":"CRAZYSLO / SOL","source":"new","decision":"skipped: pool liquidity $945 < $5000"}
+{"at":"2026-12-17T13:19:30.645Z","mint":"GPchV352Ji5YsEcceJzWyDUcHUg7LYGj3UsoUPwHpump","pool":"CHRONOS / SOL","source":"new","decision":"skipped: pool liquidity $2083 < $5000"}
+{"at":"2026-12-17T13:19:30.645Z","mint":"68hAiDFDhgJAuUQ3YW8ULzy7Wa23ZK7Hxpycxd4ppump","pool":"$AURA / SOL","source":"new","decision":"skipped: pool liquidity $4738 < $5000"}
+{"at":"2026-12-17T13:19:30.645Z","mint":"BP8BjFbheiGseoMSFavk2hZoD3F2cDNisir6Kwbg6UZF","pool":"NVIDIA / SOL","source":"new","decision":"skipped: pool liquidity $2723 < $5000"}
+{"at":"2026-12-17T13:19:30.645Z","mint":"7rNmrZ5LpTbaa18dinA4uQcfJWsJ1hCRszsj11waW7wh","pool":"SpiceKing / SOL","source":"new","decision":"skipped: pool liquidity $1026 < $5000"}
+{"at":"2026-12-17T13:19:30.645Z","mint":"Hw9CfGr5Qxc2cA2dLy3nf2csjitZTJK5Z86ZFkXBpump","pool":"Binu / SOL","source":"new","decision":"skipped: pool liquidity $1311 < $5000"}
+{"at":"2026-12-17T13:19:30.645Z","mint":"5pJv12SkmnScUsk8iaTbpU9y76U11uZQp4pZQCLipump","pool":"TIM / SOL","source":"new","decision":"skipped: pool liquidity $200 < $5000"}
+{"at":"2026-12-17T13:19:30.645Z","mint":"623AB9n22H3FMev64WkfhwbM4CXXRFiGvboX37xpump","pool":"TWO / SOL","source":"new","decision":"deferred: cycle budget used"}
+{"at":"2026-12-17T13:19:30.645Z","mint":"HywCxy5jtXaXYav6fdB8rnWPGgThyYBaUSM7YHwL5BDh","pool":"シャム猫 / SOL","source":"new","decision":"deferred: cycle budget used"}
+{"at":"2026-12-17T13:19:30.645Z","mint":"rvt6tq4g6w93vbRBnSxck7yQBJgLU8NXzRnRtW2pump","pool":"HUNDO / SOL","source":"new","decision":"skipped: pool liquidity $1438 < $5000"}
+{"at":"2026-12-17T13:19:30.645Z","mint":"F1eq4DY1ERiTYWmiZrFLhSA8wjCHHYe8st4KtA1FQ9ey","pool":"LLAMA / SOL","source":"new","decision":"skipped: pool liquidity $1781 < $5000"}
+{"at":"2026-12-17T13:19:30.645Z","mint":"5kwALnCYUDLCKpHMSg2SzSM1Sh4tmAMzYfHRDUzGpump","pool":"peoe / SOL","source":"new","decision":"skipped: pool liquidity $1468 < $5000"}
+{"at":"2026-12-17T13:19:30.645Z","mint":"DXdKWBu26MdRXL2ywwgtuXBA11tiQZksT4ATGz7WPakP","pool":"BOB / SOL","source":"new","decision":"skipped: pool liquidity $1269 < $5000"}
+{"at":"2026-12-17T13:19:50.869Z","mint":"6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump","pool":"PINO / SOL","source":"trending","decision":"investigated","verdict":"CAUTION","high_findings":0,"memo":"PINO-6d9fD5-20261217T131949","digest":"11d4fd141aa5707a97905d85e43fbde3958f69866d9387543ae66f6ba5db0aa5","anchor":null}
+{"at":"2026-12-17T13:20:10.851Z","mint":"2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH","pool":"BROK / WBTC","source":"trending","decision":"investigated","verdict":"HIGH RISK","high_findings":1,"memo":"BROK-2eqFvL-20261217T132010","digest":"3fa4499b830a9882986560dcaeb30088b6c7b4a21aed3b90629519d9aa2302ca","anchor":null}
+{"at":"2026-12-17T13:20:30.770Z","mint":"NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump","pool":"Punch / SOL","source":"trending","decision":"investigated","verdict":"CAUTION","high_findings":0,"memo":"Punch-NV2RYH-20261217T132029","digest":"9bdd84e9be8f9f8cfe8d87cb17de3e6bdf8732c86d3a0e2c94a168ebeaca5e5d","anchor":null}
+{"at":"2026-12-17T13:20:50.653Z","mint":"2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC","pool":"SKYNET / SOL","source":"trending","decision":"investigated","verdict":"CAUTION","high_findings":0,"memo":"SKYNET-2s9ycN-20261217T132049","digest":"2b8541c1462b6982cf68e98c40bacd1a0b4bfd91b06800e42f4e547765bd0f36","anchor":null}

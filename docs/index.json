@@ -1,5 +1,41 @@
 [
  {
+  "folder": "SKYNET-2s9ycN-20261217T132049",
+  "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+  "name": "Skynet (SKYNET)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-17T13:20:49.829Z",
+  "digest": "2b8541c1462b6982cf68e98c40bacd1a0b4bfd91b06800e42f4e547765bd0f36",
+  "anchor": null
+ },
+ {
+  "folder": "Punch-NV2RYH-20261217T132029",
+  "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+  "name": "パンチ (Punch)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-17T13:20:29.950Z",
+  "digest": "9bdd84e9be8f9f8cfe8d87cb17de3e6bdf8732c86d3a0e2c94a168ebeaca5e5d",
+  "anchor": null
+ },
+ {
+  "folder": "BROK-2eqFvL-20261217T132010",
+  "mint": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+  "name": "Brok (BROK)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-17T13:20:10.036Z",
+  "digest": "3fa4499b830a9882986560dcaeb30088b6c7b4a21aed3b90629519d9aa2302ca",
+  "anchor": null
+ },
+ {
+  "folder": "PINO-6d9fD5-20261217T131949",
+  "mint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+  "name": "Pino (PINO)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-17T13:19:49.912Z",
+  "digest": "11d4fd141aa5707a97905d85e43fbde3958f69866d9387543ae66f6ba5db0aa5",
+  "anchor": null
+ },
+ {
   "folder": "TWO-7jHGjf-20261217T060148",
   "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
   "name": "TwoStrangers (TWO)",
