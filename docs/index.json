@@ -1,5 +1,41 @@
 [
  {
+  "folder": "NOAH-5ncjxr-20261218T125726",
+  "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
+  "name": "TryNoah.ai (NOAH)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-18T12:57:26.755Z",
+  "digest": "644a101ce5bcfb5b4edda1eeb329b3d3741e9ffa6c9946fac1fb055ca39a101a",
+  "anchor": null
+ },
+ {
+  "folder": "katakana-AtVSWH-20261218T125706",
+  "mint": "AtVSWHZKEYJPd4yZxHm6t1WSDiximS88yyGQVkN2pump",
+  "name": "Air Katakana (katakana)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-18T12:57:06.652Z",
+  "digest": "d8302868353e3cae7e853b11537e27c25bc8ff43f0513e7d7c94f901f6498df3",
+  "anchor": null
+ },
+ {
+  "folder": "Ollie-Az8u8y-20261218T125645",
+  "mint": "Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump",
+  "name": "Ollie (Ollie)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-18T12:56:45.620Z",
+  "digest": "1f433885d059ae23b91b6fcbe4fd3062f35ac915faa7d1a48a8b6b3d0c86a316",
+  "anchor": null
+ },
+ {
+  "folder": "TWO-7jHGjf-20261218T125624",
+  "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+  "name": "TwoStrangers (TWO)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-18T12:56:24.889Z",
+  "digest": "3d441ba8ea689cd268db7a1477364ec3db332a88eb2c5edb3ee022964bf5011b",
+  "anchor": null
+ },
+ {
   "folder": "LAURA-CEiGQG-20261218T053320",
   "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
   "name": "Laura Sats (LAURA)",
