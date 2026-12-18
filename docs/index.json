@@ -1,5 +1,41 @@
 [
  {
+  "folder": "LAURA-CEiGQG-20261218T053320",
+  "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
+  "name": "Laura Sats (LAURA)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-18T05:33:20.955Z",
+  "digest": "a48f7c23624e635c2c47c876d0be51c76e26855827b616941e691971a002815e",
+  "anchor": null
+ },
+ {
+  "folder": "DMR-63hc4n-20261218T053300",
+  "mint": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
+  "name": "DeadManRolln (DMR)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-18T05:33:00.647Z",
+  "digest": "4f8546bda0446d2bf77c39556723a2177b2769e6ce41bb1347b0e128a1e7a660",
+  "anchor": null
+ },
+ {
+  "folder": "USELESS-Dz9mQ9-20261218T053240",
+  "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+  "name": "USELESS COIN (USELESS)",
+  "verdict": "NO RED FLAGS FOUND",
+  "generated_at": "2026-12-18T05:32:40.815Z",
+  "digest": "d079bb6be985f80e30fe5606dfc01cf07e3a809dcce77487399f0bfc75015874",
+  "anchor": null
+ },
+ {
+  "folder": "SAKURA-EWiVNx-20261218T053220",
+  "mint": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
+  "name": "Sakura (SAKURA)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-18T05:32:20.798Z",
+  "digest": "e6d1f0c7594eeef691112c6fbd50a3e78dec8e8bbb92cbc3ed28f7de11a1326c",
+  "anchor": null
+ },
+ {
   "folder": "CLAUDIA-2j5SaS-20261217T221320",
   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
   "name": "Claudia (CLAUDIA)",
