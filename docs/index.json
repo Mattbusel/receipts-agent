@@ -1,5 +1,41 @@
 [
  {
+  "folder": "PINO-6d9fD5-20261218T220827",
+  "mint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+  "name": "Pino (PINO)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-18T22:08:27.464Z",
+  "digest": "1fe2085cdc6b8224fa1b4381e64e4d01c61e061f2fedac1d39827047c38c9467",
+  "anchor": null
+ },
+ {
+  "folder": "CatFi-5AKD6A-20261218T220807",
+  "mint": "5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump",
+  "name": "CatFi (CatFi)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-18T22:08:07.388Z",
+  "digest": "7387d971f7415b912d565af67f07aa4e75d196e1736ed5ea7754e97148ad8cab",
+  "anchor": null
+ },
+ {
+  "folder": "Punch-NV2RYH-20261218T220747",
+  "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+  "name": "パンチ (Punch)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-18T22:07:47.707Z",
+  "digest": "674cbf3e24960618f2eec6783574f31b1c6481190a3f45ff9f60f8e01a327dbc",
+  "anchor": null
+ },
+ {
+  "folder": "pixel-7yV9Jz-20261218T220727",
+  "mint": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
+  "name": "像素谷 (pixel)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-18T22:07:27.865Z",
+  "digest": "6a1a1dbca7559b3fc82a566b8835ab5d3bba2cd5a87599878bdd5a30d2abce86",
+  "anchor": null
+ },
+ {
   "folder": "NOAH-5ncjxr-20261218T125726",
   "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
   "name": "TryNoah.ai (NOAH)",
