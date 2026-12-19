@@ -1,5 +1,41 @@
 [
  {
+  "folder": "EARTH-HvLwpX-20261219T052435",
+  "mint": "HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump",
+  "name": "Earth (modded) (EARTH)",
+  "verdict": "HIGH RISK",
+  "generated_at": "2026-12-19T05:24:35.360Z",
+  "digest": "8c06658330c1500fbd5829f8255196806dd07441723d4c840e49b652b4ca2912",
+  "anchor": null
+ },
+ {
+  "folder": "Pnut-2qEHjD-20261219T052415",
+  "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+  "name": "Peanut the Squirrel (Pnut)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-19T05:24:15.156Z",
+  "digest": "d7c51dae77f2e125a72702082708c3c7ec4b622158e052ab207f237b01d83a4a",
+  "anchor": null
+ },
+ {
+  "folder": "CLAUDIA-2j5SaS-20261219T052354",
+  "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+  "name": "Claudia (CLAUDIA)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-19T05:23:54.551Z",
+  "digest": "18594ba8d2620dc9786aa1d412f84313b298bd09a9bf04d3165c94f41af210ba",
+  "anchor": null
+ },
+ {
+  "folder": "AgenC-5yC9BM-20261219T052334",
+  "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+  "name": "AgenC (AgenC)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-19T05:23:34.161Z",
+  "digest": "cb436853d3e926d6e674e9f0ee710b88b49bb008a2e5d644775bbc5f077db567",
+  "anchor": null
+ },
+ {
   "folder": "PINO-6d9fD5-20261218T220827",
   "mint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
   "name": "Pino (PINO)",
