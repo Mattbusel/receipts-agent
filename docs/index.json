@@ -1,5 +1,41 @@
 [
  {
+  "folder": "LAURA-CEiGQG-20261219T122540",
+  "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
+  "name": "Laura Sats (LAURA)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-19T12:25:40.014Z",
+  "digest": "49ccee91990d9de94c4582518320290d27654d2c12cdab0d4d6358da94068f63",
+  "anchor": null
+ },
+ {
+  "folder": "USELESS-Dz9mQ9-20261219T122519",
+  "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+  "name": "USELESS COIN (USELESS)",
+  "verdict": "NO RED FLAGS FOUND",
+  "generated_at": "2026-12-19T12:25:19.727Z",
+  "digest": "b6475ff5c966c6d1971a901bbea72cb200f71bed015b8f9bdab9db6295308066",
+  "anchor": null
+ },
+ {
+  "folder": "three-FeMbDo-20261219T122458",
+  "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+  "name": "three.ws (three)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-19T12:24:58.850Z",
+  "digest": "013e8f09acb0f3947c4d32ad8cbfc9e0be32fd3ee89732fbe7d1bddeccc13e76",
+  "anchor": null
+ },
+ {
+  "folder": "SAKURA-EWiVNx-20261219T122438",
+  "mint": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
+  "name": "Sakura (SAKURA)",
+  "verdict": "CAUTION",
+  "generated_at": "2026-12-19T12:24:38.346Z",
+  "digest": "a03c341430934e958617792e01c09963cf293effc7f11135670db8ffcf1c278e",
+  "anchor": null
+ },
+ {
   "folder": "EARTH-HvLwpX-20261219T052435",
   "mint": "HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump",
   "name": "Earth (modded) (EARTH)",
